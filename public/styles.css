@@ -92,3 +92,8 @@ footer{display:flex;justify-content:space-between;padding:4px 2px;color:#8298b3;
  .tree-topper small{top:43px;font-size:6px}
 }
 @media(max-width:370px){.christmas-tree{height:510px}.tree-node .ornament{flex-basis:27px;height:27px}.tree-node small{font-size:6px}.tree-node b{font-size:6px}.node-wait{width:90%}}
+
+/* Chronological progression rises from the tree roots to the topper. */
+.node-mom{top:80%}.node-ca{top:63%}.node-home{top:46%}.node-name{top:29%}
+.node-wait{top:12%;left:50%;transform:translateX(-50%);width:76%}
+@media(max-width:680px){.node-mom{top:80%}.node-ca{top:63%}.node-home{top:46%}.node-name{top:29%}.node-wait{top:12%;width:84%}}
