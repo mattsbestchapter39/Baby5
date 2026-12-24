@@ -22,7 +22,7 @@ h1{font:clamp(43px,6.5vw,72px)/.94 Righteous,cursive;letter-spacing:-1px;margin:
 .trail{position:absolute;top:135px;left:17%;width:45%;height:55px;border-top:2px dashed #ffe5a9a0;border-radius:50%;transform:rotate(-17deg);filter:drop-shadow(0 0 8px #ffe5a9)}
 .spark{position:absolute;color:var(--gold);text-shadow:0 0 14px #ffe18c;animation:twinkle 2s ease-in-out infinite alternate}.s1{left:18%;top:54px}.s2{right:13%;top:105px;animation-delay:.6s}.s3{left:60%;top:37px;animation-delay:1s}
 .scene-label{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-size:8px;font-weight:1000;letter-spacing:2px;color:#d7e8f6}
-.journey,.prediction{border:1px solid #ffffff20;border-radius:20px;background:linear-gradient(145deg,#142c4bf2,#0d203bf2);box-shadow:0 14px 40px #02091650;margin-bottom:16px;padding:19px 21px}
+.journey,.prediction{position:relative;border:1px solid #ffffff20;border-radius:20px;background:linear-gradient(145deg,#142c4bf2,#0d203bf2);box-shadow:0 14px 40px #02091650;margin-bottom:16px;padding:19px 21px}
 .section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.section-heading b{font-size:8px;color:#c4d3e6}
 .track{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;position:relative;text-align:center}
 .track-line{position:absolute;top:23px;left:16%;right:16%;height:3px;background:#ffffff20;border-radius:5px}.track-line i{display:block;width:50%;height:100%;background:linear-gradient(90deg,var(--mint),var(--gold));border-radius:5px}
@@ -39,3 +39,12 @@ footer{display:flex;justify-content:space-between;padding:4px 2px;color:#8298b3;
 @media(max-width:680px){.wrap{padding:12px 13px 20px}.hero{grid-template-columns:1fr;gap:16px;padding:25px 0 18px}.hero-copy{text-align:center}.hero-copy p{font-size:13px}.hero-scene{height:220px}.sleigh{top:72px;font-size:61px}.trail{top:110px}.journey,.prediction{padding:16px 13px}.stop-icon{width:42px;height:42px;font-size:20px}.stop b{font-size:8px}.stop small{font-size:8px;max-width:100px}.track-line{top:20px}.star-play{flex-wrap:wrap}.star-play small{flex:1}.tap-star{margin-left:0}.prediction{grid-template-columns:1fr}.poll-title{text-align:center}.vote-buttons{justify-content:center}.scoreboard,.vote-message{grid-column:1}.scoreboard{width:100%}footer{font-size:7px}}
 @media(max-width:360px){h1{font-size:43px}.stop small{font-size:7px}.vote-btn{padding:9px 10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+
+/* Hidden stars are scattered through the scene and tracker. */
+.collectible-star{position:absolute;z-index:8;border:0;background:transparent;color:#ffe7a0;font-size:22px;line-height:1;padding:5px;cursor:pointer;text-shadow:0 0 7px #fff2b8,0 0 17px #ffd477;animation:twinkle 1.8s ease-in-out infinite alternate;transition:transform .2s,opacity .2s}
+.collectible-star:hover{transform:scale(1.45) rotate(15deg)}
+.collectible-star.collected{color:#fff;opacity:.25;animation:none;cursor:default;text-shadow:none}
+.scene-star.star-a{left:12%;top:33%}.scene-star.star-b{right:18%;top:63%}
+.journey-star.star-c{right:18%;top:13px}.journey-star.star-d{left:47%;bottom:12px}
+.poll-star.star-e{left:9px;top:45%}.poll-star.star-f{right:12px;bottom:24px}
