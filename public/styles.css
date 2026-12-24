@@ -48,3 +48,47 @@ footer{display:flex;justify-content:space-between;padding:4px 2px;color:#8298b3;
 .scene-star.star-a{left:12%;top:33%}.scene-star.star-b{right:18%;top:63%}
 .journey-star.star-c{right:18%;top:13px}.journey-star.star-d{left:47%;bottom:12px}
 .poll-star.star-e{left:9px;top:45%}.poll-star.star-f{right:12px;bottom:24px}
+
+
+/* Christmas tree milestone journey */
+.tree-intro{max-width:590px;margin:-7px auto 15px;text-align:center;color:#c4d3e6;font-size:11px;line-height:1.6}
+.tree-intro span{color:var(--gold)}
+.christmas-tree{position:relative;width:min(100%,540px);height:590px;margin:0 auto 5px;isolation:isolate}
+.tree-glow{position:absolute;inset:7% 15% 4%;background:radial-gradient(ellipse,#7bc9a51b 0%,#7bc9a500 68%);filter:blur(15px);z-index:-1}
+.tree-shape{position:absolute;inset:5% 13% 8%;background:linear-gradient(155deg,#276d5d 0%,#155747 48%,#0b3d39 100%);clip-path:polygon(50% 0,61% 16%,57% 16%,72% 34%,66% 34%,84% 56%,75% 56%,100% 82%,0 82%,25% 56%,16% 56%,34% 34%,28% 34%,43% 16%,39% 16%);filter:drop-shadow(0 12px 16px #02091680)}
+.tree-shape:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 22px,#ffffff09 23px 24px,transparent 25px 42px);clip-path:inherit}
+.tree-garland{position:absolute;inset:5% 13% 8%;width:74%;height:87%;overflow:visible;z-index:1;filter:drop-shadow(0 0 5px #ffe29a99)}
+.tree-garland path{fill:none;stroke:#f8d98c;stroke-width:3.3;stroke-linecap:round;stroke-dasharray:2 2}
+.tree-topper{position:absolute;z-index:5;top:0;left:50%;transform:translateX(-50%);width:56px;height:56px;display:grid;place-items:center;color:#ffe8a2;font-size:43px;text-shadow:0 0 7px #fff2b8,0 0 18px #ffd477;filter:drop-shadow(0 0 12px #ffd47755);animation:topperGlow 2.6s ease-in-out infinite}
+.tree-topper small{position:absolute;top:48px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:7px;letter-spacing:1.4px;font-weight:1000;color:#ffe8a2;text-shadow:0 1px 5px #06152c}
+.tree-node{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;width:48%;min-height:58px}
+.tree-node .ornament{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 25%,#fff2c9,#e6b95f 38%,#98602b 100%);border:2px solid #ffe7a4;box-shadow:0 0 0 4px #f9d78a20,0 0 16px #ffd47755;color:#65421e;font-size:18px}
+.tree-node .node-copy{display:flex;flex-direction:column;gap:2px;text-shadow:0 1px 5px #07172c}
+.tree-node b{font-size:8px;letter-spacing:.7px;color:#fff3d2}
+.tree-node small{font-size:8px;line-height:1.35;color:#d0dfeb}
+.tree-node.done .ornament{background:radial-gradient(circle at 32% 25%,#fff,#a9edcf 40%,#398a73 100%);border-color:#c8ffe7;color:#174d43;box-shadow:0 0 0 4px #8be5c225,0 0 17px #8be5c277}
+.tree-node.current .ornament{background:radial-gradient(circle at 32% 25%,#fff9d8,#ffd477 42%,#c27b35 100%);border-color:#fff0bd;animation:currentPulse 1.8s ease-in-out infinite}
+.node-mom{left:2%;top:68%;flex-direction:row-reverse;text-align:right}
+.node-ca{right:0;top:51%}
+.node-home{left:1%;top:34%;flex-direction:row-reverse;text-align:right}
+.node-name{right:0;top:18%}
+.node-wait{left:50%;top:83%;transform:translateX(-50%);width:76%;justify-content:center;text-align:center}
+.node-wait .node-copy{max-width:210px}
+.tree-base{position:absolute;bottom:3%;left:0;right:0;text-align:center;color:#c8d8e5;font-size:7px;font-weight:1000;letter-spacing:1.7px}
+.tree-footnote{text-align:center;color:#b9cce0;font-size:9px;margin:3px 0 0}
+@keyframes topperGlow{0%,100%{filter:drop-shadow(0 0 5px #ffd47766);opacity:.62}50%{filter:drop-shadow(0 0 20px #ffd477);opacity:.9}}
+@keyframes currentPulse{0%,100%{box-shadow:0 0 0 4px #ffd47720,0 0 9px #ffd47755}50%{box-shadow:0 0 0 7px #ffd47718,0 0 22px #ffd477aa}}
+@media(max-width:680px){
+ .christmas-tree{height:535px;width:100%;max-width:430px}
+ .tree-shape{inset:7% 9% 9%}
+ .tree-garland{inset:7% 9% 9%;width:82%;height:84%}
+ .tree-node{width:48%;gap:5px;min-height:55px}
+ .tree-node .ornament{flex-basis:31px;height:31px;font-size:15px}
+ .tree-node b{font-size:7px;letter-spacing:.35px}
+ .tree-node small{font-size:7px}
+ .node-mom{left:0;top:68%}.node-ca{right:0;top:51%}.node-home{left:0;top:34%}.node-name{right:0;top:18%}
+ .node-wait{top:83%;width:84%}
+ .tree-topper{font-size:38px;width:48px;height:48px}
+ .tree-topper small{top:43px;font-size:6px}
+}
+@media(max-width:370px){.christmas-tree{height:510px}.tree-node .ornament{flex-basis:27px;height:27px}.tree-node small{font-size:6px}.tree-node b{font-size:6px}.node-wait{width:90%}}
