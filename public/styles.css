@@ -97,3 +97,9 @@ footer{display:flex;justify-content:space-between;padding:4px 2px;color:#8298b3;
 .node-mom{top:80%}.node-ca{top:63%}.node-home{top:46%}.node-name{top:29%}
 .node-wait{top:12%;left:50%;transform:translateX(-50%);width:76%}
 @media(max-width:680px){.node-mom{top:80%}.node-ca{top:63%}.node-home{top:46%}.node-name{top:29%}.node-wait{top:12%;width:84%}}
+
+/* The final star stays dormant until the family confirms his arrival. */
+.tree-topper.locked{color:#a9b8c9;opacity:.34;text-shadow:0 0 4px #d7e3ef55;filter:none;animation:none}
+.tree-topper.locked small{color:#a9b8c9}
+.christmas-tree.arrived .tree-topper{color:#fff0ae;opacity:1;text-shadow:0 0 10px #fff2b8,0 0 24px #ffd477;filter:drop-shadow(0 0 16px #ffd477);animation:topperGlow 1.6s ease-in-out infinite}
+.christmas-tree.arrived .tree-topper small{color:#ffe8a2}
