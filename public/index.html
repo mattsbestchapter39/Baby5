@@ -2,36 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#10172e"><meta name="description" content="Follow Baby's Big Adventure — a little Christmas miracle is on the way.">
-<meta property="og:title" content="Baby's Big Adventure"><meta property="og:description" content="A little Christmas miracle is on the way. Follow along and cast your Christmas prediction!">
-<title>Baby's Big Adventure</title><link rel="stylesheet" href="/styles.css">
+<meta name="theme-color" content="#09152c"><meta name="description" content="Join the family quest in Baby's Big Adventure. Cast your Christmas prediction and follow the celebration.">
+<meta property="og:title" content="Baby's Big Adventure"><meta property="og:description" content="A tiny hero. A big adventure. One unforgettable arrival.">
+<title>Baby's Big Adventure</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Righteous&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-<div class="sky"><div class="stars"></div><div class="moon"></div><div class="snow snow-a"></div><div class="snow snow-b"></div></div>
-<main class="page">
-<header class="top"><div class="eyebrow"><span class="spark">✦</span> A VERY SPECIAL DELIVERY <span class="spark">✦</span></div>
-<h1>Baby's Big<br><em>Adventure</em></h1>
-<p class="intro">A little Christmas miracle is on the way.</p></header>
-<section class="journey" aria-label="Baby's journey">
-<div class="journey-head"><span>THE JOURNEY</span><span class="live"><i></i> FAMILY UPDATES</span></div>
-<div class="route">
-<div class="route-line"></div>
-<div class="stop done"><span class="stop-icon">✧</span><div><b>The adventure begins</b><small>Our family's newest chapter</small></div><span class="check">✓</span></div>
-<div class="stop"><span class="stop-icon">☁</span><div><b>On the way to meet us</b><small>We'll share confirmed updates here</small></div><span class="pending">···</span></div>
-<div class="stop"><span class="stop-icon">★</span><div><b>Our little Christmas miracle</b><small>The moment we've all been waiting for</small></div><span class="pending">···</span></div>
-</div>
-<div class="arrival"><span class="arrival-star">✦</span><div><b>Destination: HOME IN OUR HEARTS</b><small>Every great adventure has a beautiful beginning.</small></div></div>
+<div class="ambient" aria-hidden="true"><div class="aurora"></div><div class="stars"></div><div class="snow snow-one"></div><div class="snow snow-two"></div></div>
+<main class="game-shell">
+<header class="hud"><a class="brand" href="#" aria-label="Baby's Big Adventure home"><span class="brand-mark">✦</span><span>BABY QUEST <small>THE CHRISTMAS EDITION</small></span></a><div class="hud-right"><div class="hud-chip"><span>⭐</span><b id="star-count">0</b><small>STARS</small></div><button class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="Turn sound on">♫ <span>SOUND OFF</span></button></div></header>
+<section class="hero">
+<div class="hero-copy"><div class="quest-label"><span class="pulse"></span> A NEW QUEST IS UNFOLDING</div><h1>Baby's Big<br><em>Adventure!</em></h1><p class="hero-sub">A tiny hero. A big adventure.<br>One unforgettable Christmas arrival.</p><div class="hero-actions"><a href="#quest-map" class="play-button">LET'S GO <span>➜</span></a><span class="players"><span class="player-dots">● ● ●</span> THE WHOLE FAMILY IS INVITED</span></div></div>
+<div class="hero-art" aria-label="Illustration of a magical Christmas night journey"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="moon">☾</div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div><div class="pine pine-a">♠</div><div class="pine pine-b">♠</div><div class="gift gift-a">🎁</div><div class="gift gift-b">🎁</div><div class="sleigh">🛷</div><div class="hero-star star-a">✦</div><div class="hero-star star-b">✧</div><div class="hero-star star-c">✦</div><div class="art-caption">THE NORTH STAR IS CALLING</div></div>
 </section>
-<section class="poll">
-<div class="poll-kicker">🎄 THE BIG CHRISTMAS QUESTION</div>
-<h2>Will baby be born<br>on Christmas?</h2>
-<p class="poll-copy">Make your prediction! See how the family is voting.</p>
-<div class="choices"><button class="choice yes" data-choice="yes"><span>🎁</span> YES, CHRISTMAS BABY!</button><button class="choice no" data-choice="no"><span>✨</span> NO, ANOTHER DAY!</button></div>
-<div class="results"><div class="result-label"><span>FAMILY PREDICTIONS</span><span id="total">0 votes</span></div><div class="bar"><div id="yesbar"></div></div><div class="legend"><span><i class="dot yesdot"></i> Yes <b id="yescount">0</b></span><span><i class="dot nodot"></i> No <b id="nocount">0</b></span></div></div>
-<p id="vote-message" class="vote-message" aria-live="polite">One vote per connection. The scoreboard updates as family votes come in.</p>
+<section class="map-panel" id="quest-map">
+<div class="section-top"><div><span class="eyebrow">01 / THE MAIN QUEST</span><h2>The journey to <span>hello.</span></h2></div><div class="quest-status"><i></i> FAMILY STORY MODE</div></div>
+<p class="map-intro">Follow the adventure as the family shares updates. This is our storybook map—not a live location or medical tracker.</p>
+<div class="map-world"><div class="map-path"></div><div class="map-glow"></div>
+<div class="map-node node-start unlocked"><div class="node-orb">🏡</div><div class="node-copy"><b>THE STORY BEGINS</b><small>Our family's newest chapter</small><span class="node-state">✦ THE ADVENTURE IS ON</span></div></div>
+<div class="map-node node-middle"><div class="node-orb">☁️</div><div class="node-copy"><b>THE BIG JOURNEY</b><small>Family updates will appear here</small><span class="node-state">◌ AWAITING AN UPDATE</span></div></div>
+<div class="map-node node-finish"><div class="node-orb">🏰</div><div class="node-copy"><b>THE GRAND ARRIVAL</b><small>Meet our newest little legend</small><span class="node-state">🔒 THE FINALE</span></div></div>
+<div class="map-deco deco-snowman">⛄</div><div class="map-deco deco-tree">🎄</div><button class="tap-star tap-star-one" aria-label="Collect a star">✦</button><button class="tap-star tap-star-two" aria-label="Collect a star">✧</button><button class="tap-star tap-star-three" aria-label="Collect a star">✦</button><div class="map-hint">✨ TAP THE FLOATING STARS</div></div>
+<div class="map-footer"><span>QUEST PROGRESS</span><b>THE STORY IS JUST BEGINNING</b><div class="progress-track"><i></i></div><small>Milestones unlock when the family shares confirmed news.</small></div>
 </section>
-<section class="note"><div class="note-icon">♡</div><p>Thank you for being part of this little adventure. We'll share the happy news right here when our newest family member arrives.</p></section>
-<footer><span>MADE WITH LOVE, UNDER THE CHRISTMAS STARS</span><span>✦ ✧ ✦</span></footer>
+<section class="prediction-panel">
+<div class="prediction-art"><div class="big-gift">🎁</div><div class="mini-spark">✦　✧　✦</div><span>THE FAMILY CHALLENGE</span></div>
+<div class="prediction-content"><span class="eyebrow">02 / MAKE YOUR PREDICTION</span><h2>Christmas baby…<br><em>yes or no?</em></h2><p>When do you think our little guy will make his grand entrance? Lock in your prediction and see where the family stands.</p>
+<div class="vote-buttons"><button class="vote-btn vote-yes" data-choice="yes"><span>🎄</span><b>CHRISTMAS DAY!</b><small>Team YES</small></button><button class="vote-btn vote-no" data-choice="no"><span>❄️</span><b>ANOTHER DAY!</b><small>Team NO</small></button></div>
+<div class="scoreboard"><div class="score-head"><b>🏆 FAMILY SCOREBOARD</b><span id="total">0 PLAYERS</span></div><div class="score-track"><i id="yesbar"></i></div><div class="score-legend"><span><i class="yes-dot"></i> YES <b id="yescount">0</b></span><span><i class="no-dot"></i> NO <b id="nocount">0</b></span></div></div><p class="vote-message" id="vote-message" aria-live="polite">Choose your side. One prediction per browser.</p></div>
+</section>
+<section class="cheer-panel"><div class="cheer-icon">💌</div><div><span class="eyebrow">03 / SEND SOME GOOD VIBES</span><h2>Every hero needs a cheering squad.</h2><p>You're part of this adventure. Thanks for surrounding our growing family with love.</p></div><button id="cheer-button" class="cheer-button">SEND A CHEER <span>♡</span></button></section>
+<footer><span>BUILT WITH LOVE & A LITTLE CHRISTMAS MAGIC</span><span>✦ BABY'S BIG ADVENTURE ✦</span></footer>
 </main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="/app.js"></script>
 </body></html>
