@@ -1,0 +1,16 @@
+{
+  "name": "babys-big-adventure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A festive, shareable baby arrival tracker and Christmas prediction poll.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
