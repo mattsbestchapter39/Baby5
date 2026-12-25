@@ -121,3 +121,31 @@ footer{display:flex;justify-content:space-between;padding:4px 2px;color:#8298b3;
  .tree-milestone .ornament{flex-basis:28px;width:28px;height:32px;font-size:14px}
  .tree-milestone b{font-size:6.5px}.tree-milestone small{font-size:5.7px}
 }
+
+/* Bright, storybook Christmas tree treatment inspired by the supplied references. */
+.christmas-tree-scene{background:radial-gradient(ellipse at 50% 48%,#4e8b9b 0%,#214f6a 44%,#102b49 100%);overflow:hidden}
+.christmas-tree-scene:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 100%,#dff7ff28,transparent 48%);z-index:0}
+.family-tree-art{width:430px;height:560px;top:12px;filter:drop-shadow(0 10px 12px #020d1b77)}
+.tree-topper{top:5px;z-index:5}.tree-topper span{font-family:Arial,sans-serif;font-size:51px;color:#ffdc59;-webkit-text-stroke:2px #fff1a2;text-shadow:0 0 4px #fff,0 0 14px #ffe45e,0 0 30px #ffb52e}.tree-topper small{background:#102744b8;padding:3px 7px;border-radius:20px}
+.tree-milestone{background:linear-gradient(135deg,#0a2943f2,#174d55f0);border-color:#ffe6a366;box-shadow:0 5px 15px #02091677,0 0 12px #f9d66b18,inset 0 1px #ffffff35}
+.tree-milestone .ornament{border-radius:50%;box-shadow:inset -4px -5px 8px #0004,inset 3px 3px 7px #fff9,0 0 15px #ffe6a155}
+.tree-milestone.done .ornament{background:radial-gradient(circle at 32% 23%,#fff5c9,#ffcc54 44%,#c14d36);border-color:#fff0b4}
+.tree-milestone.current .ornament{background:radial-gradient(circle at 32% 23%,#fff,#ffe875 44%,#ed8b32)}
+.tree-milestone.waiting .ornament{background:radial-gradient(circle at 32% 23%,#fff,#b8e6f4 48%,#4386a5)}
+.milestone-one{left:13px;top:478px}.milestone-two{right:13px;top:397px}.milestone-three{left:13px;top:316px}.milestone-four{right:13px;top:235px}.milestone-five{left:13px;top:154px}.milestone-six{right:13px;top:76px}
+.tree-gifts{position:absolute;z-index:3;left:50%;bottom:28px;transform:translateX(-50%);width:210px;height:57px;pointer-events:none}
+.gift{position:absolute;bottom:0;display:block;width:58px;height:39px;border:2px solid #f5d99b;border-radius:3px;background:linear-gradient(90deg,#b7354d 0 42%,#f7d68c 42% 57%,#b7354d 57%);box-shadow:0 5px 10px #06152688}
+.gift:before{content:"";position:absolute;left:-3px;right:-3px;top:-7px;height:9px;background:#f6d99b;border:1px solid #fff0c4;border-radius:3px}
+.gift:after{content:"";position:absolute;left:50%;top:-19px;width:26px;height:14px;transform:translateX(-50%);border:4px solid #f6d99b;border-radius:50% 50% 0 50%;border-bottom:0}
+.gift-a{left:5px;transform:rotate(-5deg);background:linear-gradient(90deg,#286eaa 0 42%,#f7d68c 42% 57%,#286eaa 57%)}
+.gift-b{left:76px;bottom:-4px;width:63px;height:45px;background:linear-gradient(90deg,#e4a33d 0 42%,#fff0b4 42% 57%,#e4a33d 57%)}
+.gift-c{right:0;transform:rotate(5deg)}
+.tree-base-label{bottom:7px;z-index:4;text-shadow:0 1px 5px #001}.tree-footnote{color:#e1f1fa}
+@media(max-width:680px){
+ .family-tree-art{width:310px;height:470px;top:85px}
+ .tree-topper{top:7px}.tree-topper span{font-size:43px}
+ .tree-milestone{width:calc(50% - 10px);min-height:70px}
+ .milestone-one{left:6px;top:530px}.milestone-two{right:6px;top:450px}.milestone-three{left:6px;top:370px}.milestone-four{right:6px;top:290px}.milestone-five{left:6px;top:210px}.milestone-six{right:6px;top:125px}
+ .tree-gifts{bottom:30px;transform:translateX(-50%) scale(.82)}
+}
+@media(max-width:380px){.milestone-one{top:560px}.milestone-two{top:480px}.milestone-three{top:400px}.milestone-four{top:320px}.milestone-five{top:240px}.milestone-six{top:155px}}
