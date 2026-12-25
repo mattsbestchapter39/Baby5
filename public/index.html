@@ -38,27 +38,53 @@
   <button class="collectible-star journey-star star-d" data-star-id="d" aria-label="Collect a hidden star">✧</button>
   <div class="section-heading"><span>THE JOURNEY</span><b>✦ FAMILY TRACKER ✦</b></div>
   <p class="journey-note">The adventure began with a Mother’s Day surprise. Now, after nine months of waiting, we’re getting close to meeting our little Christmas miracle.</p>
-  <div class="quest-intro">
-    <span class="quest-eyebrow">✦ THE CHRISTMAS QUEST ✦</span>
-    <h3>THE ROAD TO <em>MEETING HIM</em></h3>
-    <p>Six chapters. One unforgettable arrival. Clear each level on the way to the grand finale.</p>
+  <div class="tree-intro">
+    <span class="tree-eyebrow">✦ OUR CHRISTMAS STORY ✦</span>
+    <h3>THE TREE OF <em>OUR JOURNEY</em></h3>
+    <p>Every ornament marks a chapter. Follow the lights all the way to the little star waiting at the top.</p>
   </div>
-  <div class="quest-hud">
-    <div class="quest-hud-label"><span>ADVENTURE PROGRESS</span><b>04 <i>/ 06</i></b></div>
-    <div class="quest-progress"><span></span></div>
-    <div class="quest-hud-foot"><span>✦ 4 LEVELS CLEARED</span><span>★ FINAL BOSS: LOVE</span></div>
+  <div class="tree-progress">
+    <div class="tree-progress-head"><span>OUR STORY SO FAR</span><b>5 CHAPTERS IN MOTION</b></div>
+    <div class="tree-progress-lights"><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="current"></i><i></i></div>
+    <div class="tree-progress-foot"><span>4 MEMORIES MADE</span><span>1 BIG ARRIVAL TO COME</span></div>
   </div>
-  <div class="quest-board" aria-label="Six-level Christmas adventure map">
-    <div class="quest-sky-orb orb-one"></div><div class="quest-sky-orb orb-two"></div>
-    <div class="quest-level complete level-one"><div class="level-top"><span class="level-number">LEVEL 01</span><span class="level-status">✓ CLEARED</span></div><div class="level-main"><span class="level-icon">💐</span><div><b>THE BIG REVEAL</b><small>Mother’s Day surprise</small></div></div><div class="level-bottom"><span>FIRST CHAPTER</span><span class="level-medal">★</span></div></div>
-    <div class="quest-level complete level-two"><div class="level-top"><span class="level-number">LEVEL 02</span><span class="level-status">✓ CLEARED</span></div><div class="level-main"><span class="level-icon">🌴</span><div><b>BACK TO CALIFORNIA</b><small>A new chapter back home</small></div></div><div class="level-bottom"><span>HOME TURF UNLOCKED</span><span class="level-medal">★</span></div></div>
-    <div class="quest-level complete level-three"><div class="level-top"><span class="level-number">LEVEL 03</span><span class="level-status">✓ CLEARED</span></div><div class="level-main"><span class="level-icon">🏡</span><div><b>HOME SWEET HOME</b><small>A place for our growing family</small></div></div><div class="level-bottom"><span>NEW BASE ESTABLISHED</span><span class="level-medal">★</span></div></div>
-    <div class="quest-level complete level-four"><div class="level-top"><span class="level-number">LEVEL 04</span><span class="level-status">✓ CLEARED</span></div><div class="level-main"><span class="level-icon">💛</span><div><b>THE NAME QUEST</b><small>A little name chosen just for him</small></div></div><div class="level-bottom"><span>IDENTITY DISCOVERED</span><span class="level-medal">★</span></div></div>
-    <div class="quest-level active level-five"><div class="level-top"><span class="level-number">LEVEL 05</span><span class="level-status">▶ IN PROGRESS</span></div><div class="level-main"><span class="level-icon">✨</span><div><b>THE FINAL WAIT</b><small>Mom and baby are healthy. We’re being monitored while we wait.</small></div></div><div class="level-bottom"><span>YOU ARE HERE</span><span class="level-pulse">●</span></div></div>
-    <div class="quest-level locked level-six"><div class="level-top"><span class="level-number">LEVEL 06 • FINALE</span><span class="level-status">🔒 LOCKED</span></div><div class="level-main"><span class="level-icon">👶</span><div><b>THE BIG ARRIVAL</b><small>Meet the newest member of the K family</small></div></div><div class="level-bottom"><span>UNLOCKS WHEN HE ARRIVES</span><span class="level-lock">✦</span></div></div>
-    <div class="quest-board-caption">✧ EVERY GREAT ADVENTURE HAS A LITTLE CHRISTMAS MAGIC ✧</div>
+  <div class="christmas-tree-scene" aria-label="A decorated Christmas tree with six milestone ornaments marking the family's journey">
+    <div class="tree-glow"></div>
+    <div class="tree-topper"><span>✦</span><small>THE STAR WE'RE WAITING FOR</small></div>
+    <svg class="family-tree-art" viewBox="0 0 420 570" role="img" aria-label="Evergreen Christmas tree wrapped in a glowing spiral of Christmas lights">
+      <defs>
+        <linearGradient id="evergreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f9b78"/><stop offset=".48" stop-color="#12634f"/><stop offset="1" stop-color="#073b3c"/></linearGradient>
+        <linearGradient id="garland" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a5"/><stop offset=".5" stop-color="#d9a64d"/><stop offset="1" stop-color="#fff0bd"/></linearGradient>
+        <filter id="treeShadow"><feGaussianBlur stdDeviation="8"/></filter>
+      </defs>
+      <ellipse cx="210" cy="535" rx="112" ry="18" fill="#020b18" opacity=".42" filter="url(#treeShadow)"/>
+      <path d="M210 34 L165 112 L183 112 L130 190 L153 190 L92 278 L128 278 L60 370 L145 370 L105 440 L315 440 L275 370 L360 370 L292 278 L328 278 L267 190 L290 190 L237 112 L255 112 Z" fill="url(#evergreen)" stroke="#70c9a1" stroke-opacity=".32" stroke-width="2"/>
+      <path d="M210 32 L210 440" stroke="#a6e6bd" stroke-opacity=".16" stroke-width="3"/>
+      <path d="M188 440 L232 440 L239 526 L181 526 Z" fill="#8b542f" stroke="#d79a58" stroke-width="3"/>
+      <path d="M198 450 L198 516 M220 450 L220 516" stroke="#f1bd78" stroke-opacity=".45" stroke-width="4"/>
+      <path d="M210 78 C115 108 293 138 210 177 S112 238 210 270 S305 328 210 365 S126 405 210 425" fill="none" stroke="#071e28" stroke-opacity=".7" stroke-width="17" stroke-linecap="round"/>
+      <path d="M210 78 C115 108 293 138 210 177 S112 238 210 270 S305 328 210 365 S126 405 210 425" fill="none" stroke="url(#garland)" stroke-width="9" stroke-linecap="round"/>
+      <path d="M210 78 C115 108 293 138 210 177 S112 238 210 270 S305 328 210 365 S126 405 210 425" fill="none" stroke="#fff4c9" stroke-opacity=".75" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 13"/>
+      <g class="tree-baubles">
+        <circle cx="151" cy="125" r="12" fill="#e85f68" stroke="#ffc2a9" stroke-width="3"/><circle cx="267" cy="151" r="11" fill="#5cc7d4" stroke="#b8f3f2" stroke-width="3"/>
+        <circle cx="123" cy="229" r="13" fill="#f3bd55" stroke="#ffe7a3" stroke-width="3"/><circle cx="286" cy="245" r="12" fill="#d66ba1" stroke="#ffc4df" stroke-width="3"/>
+        <circle cx="155" cy="320" r="12" fill="#5fc99a" stroke="#c4f6d6" stroke-width="3"/><circle cx="267" cy="347" r="13" fill="#e85f68" stroke="#ffc2a9" stroke-width="3"/>
+        <circle cx="210" cy="194" r="8" fill="#ffe9a5"/><circle cx="207" cy="393" r="9" fill="#72d5e3"/>
+      </g>
+      <g class="tree-bulbs">
+        <circle cx="185" cy="101" r="5" fill="#fff0a8"/><circle cx="245" cy="119" r="5" fill="#ff9fb5"/><circle cx="172" cy="163" r="5" fill="#8be5c2"/><circle cx="250" cy="208" r="5" fill="#fff0a8"/><circle cx="176" cy="250" r="5" fill="#ff9fb5"/><circle cx="248" cy="294" r="5" fill="#8be5c2"/><circle cx="183" cy="342" r="5" fill="#fff0a8"/><circle cx="239" cy="382" r="5" fill="#ff9fb5"/>
+      </g>
+    </svg>
+    <div class="tree-milestone milestone-one done"><span class="ornament">💐<i>01</i></span><div><b>THE BIG REVEAL</b><small>Mother’s Day surprise</small><em>✦ MEMORY MADE</em></div></div>
+    <div class="tree-milestone milestone-two done"><span class="ornament">🌴<i>02</i></span><div><b>BACK TO CALIFORNIA</b><small>A new chapter back home</small><em>✦ MEMORY MADE</em></div></div>
+    <div class="tree-milestone milestone-three done"><span class="ornament">🏡<i>03</i></span><div><b>HOME SWEET HOME</b><small>A place for our growing family</small><em>✦ MEMORY MADE</em></div></div>
+    <div class="tree-milestone milestone-four done"><span class="ornament">💛<i>04</i></span><div><b>THE NAME QUEST</b><small>A little name chosen just for him</small><em>✦ MEMORY MADE</em></div></div>
+    <div class="tree-milestone milestone-five current"><span class="ornament">✨<i>05</i></span><div><b>THE FINAL WAIT</b><small>Mom and baby are healthy. We’re being monitored while we wait.</small><em>✦ HAPPENING NOW</em></div></div>
+    <div class="tree-milestone milestone-six waiting"><span class="ornament">👶<i>06</i></span><div><b>THE BIG ARRIVAL</b><small>Meet the newest member of the K family</small><em>★ THE GRAND FINALE</em></div></div>
+    <div class="tree-base-label">THE K FAMILY • CHRISTMAS 2026</div>
+    <div class="tree-tinsel tinsel-left">✧　✦　✧</div><div class="tree-tinsel tinsel-right">✦　✧　✦</div>
   </div>
-  <p class="tree-footnote">The grand finale is waiting for the best plot twist of all. ❤️</p>
+  <p class="tree-footnote">Six ornaments. A lifetime of love. The brightest one is still to come. ❤️</p>
 </section>
 <section class="prediction">
   <button class="collectible-star poll-star star-e" data-star-id="e" aria-label="Collect a hidden star">✦</button>
