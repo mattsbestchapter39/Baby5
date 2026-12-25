@@ -50,57 +50,74 @@ footer{display:flex;justify-content:space-between;padding:4px 2px;color:#8298b3;
 .poll-star.star-e{left:9px;top:45%}.poll-star.star-f{right:12px;bottom:24px}
 
 
-/* Christmas adventure map — game-style level select */
-.quest-intro{text-align:center;margin:-5px auto 17px;max-width:620px}
-.quest-eyebrow{display:inline-block;padding:6px 11px;border:1px solid #ffd47755;border-radius:30px;background:#ffd47712;color:#ffe3a0;font-size:8px;font-weight:1000;letter-spacing:2px;box-shadow:0 0 20px #ffd47712}
-.quest-intro h3{font:clamp(24px,4vw,36px)/1.05 Righteous,cursive;margin:12px 0 7px;color:#fff8e9;text-shadow:0 3px 18px #0008}
-.quest-intro h3 em{font-style:normal;color:#ffd477}
-.quest-intro p{margin:0;color:#bfd0e1;font-size:11px;line-height:1.55}
-.quest-hud{max-width:610px;margin:0 auto 18px;padding:12px 15px;border:1px solid #ffffff24;border-radius:13px;background:linear-gradient(110deg,#0a1930ed,#173657ed);box-shadow:inset 0 1px #ffffff12,0 8px 22px #02091655}
-.quest-hud-label,.quest-hud-foot{display:flex;align-items:center;justify-content:space-between}
-.quest-hud-label{font-size:8px;font-weight:1000;letter-spacing:1.4px;color:#dce9f6}
-.quest-hud-label b{font:900 17px Righteous,cursive;color:#ffe19a;letter-spacing:.5px}
-.quest-hud-label b i{font-style:normal;color:#9eb4ca;font-size:12px}
-.quest-progress{height:8px;margin:8px 0 7px;border-radius:10px;background:#ffffff17;overflow:hidden;box-shadow:inset 0 2px 4px #0005}
-.quest-progress span{display:block;width:66.666%;height:100%;border-radius:10px;background:linear-gradient(90deg,#55d6b0,#a4f0c9 48%,#ffe18c);box-shadow:0 0 13px #8be5c2aa}
-.quest-hud-foot{font-size:7px;font-weight:1000;letter-spacing:1px;color:#9fb7ce}
-.quest-hud-foot span:first-child{color:#8be5c2}
-.quest-board{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:650px;margin:0 auto;padding:22px 16px 18px;border:1px solid #a9d9ed3d;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#39678988,transparent 52%),linear-gradient(155deg,#183d60 0%,#102b49 52%,#0b203a 100%);box-shadow:inset 0 1px #ffffff22,0 18px 35px #02091670}
-.quest-board:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.22;background-image:radial-gradient(2px 2px at 17% 14%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 77% 20%,#ffe6a1 50%,transparent 60%),radial-gradient(1px 1px at 43% 56%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 91% 75%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 8% 84%,#fff 50%,transparent 60%)}
-.quest-sky-orb{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(1px)}
-.orb-one{width:170px;height:170px;right:-75px;top:90px;background:#ffd4770d;box-shadow:0 0 55px #ffd47712}
-.orb-two{width:130px;height:130px;left:-70px;bottom:60px;background:#8be5c20d;box-shadow:0 0 45px #8be5c215}
-.quest-level{position:relative;min-width:0;min-height:132px;padding:11px 11px 9px;border:1px solid #ffffff28;border-radius:15px;background:linear-gradient(145deg,#ffffff17,#ffffff08);box-shadow:0 7px 0 #06162a66,0 12px 20px #02091635,inset 0 1px #ffffff19;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .2s,box-shadow .2s}
-.quest-level:after{content:"";position:absolute;top:-36px;right:-31px;width:88px;height:88px;border-radius:50%;background:#ffffff0b;pointer-events:none}
-.level-top,.level-bottom{display:flex;align-items:center;justify-content:space-between;gap:5px}
-.level-number{font-size:7px;font-weight:1000;letter-spacing:1.2px;color:#b8cde0}
-.level-status{font-size:7px;font-weight:1000;letter-spacing:.6px;color:#8be5c2}
-.level-main{display:flex;align-items:center;gap:9px;min-width:0;padding:9px 0}
-.level-main>div{min-width:0;display:flex;flex-direction:column;gap:4px}
-.level-icon{flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;border-radius:13px;font-size:24px;background:linear-gradient(145deg,#ffffff26,#ffffff0c);border:1px solid #ffffff26;box-shadow:inset 0 1px #ffffff25,0 4px 10px #0003}
-.level-main b{font-size:9px;line-height:1.15;letter-spacing:.45px;color:#fff8e9}
-.level-main small{font-size:8px;line-height:1.3;color:#c2d2e2}
-.level-bottom{padding-top:7px;border-top:1px solid #ffffff17;font-size:6px;font-weight:1000;letter-spacing:.85px;color:#a9bfd3}
-.level-medal{font-size:14px;color:#ffe18c;text-shadow:0 0 10px #ffd477}
-.quest-level.complete{border-color:#75dfbd55;background:linear-gradient(145deg,#1c705d99,#164c4b99 65%,#123a48cc)}
-.quest-level.complete .level-status{color:#9bf1d1}
-.quest-level.complete .level-icon{background:linear-gradient(145deg,#baf5dc,#4dbb99);border-color:#c8ffe7;color:#174d43;box-shadow:0 0 18px #8be5c233}
-.quest-level.complete .level-number{color:#a4e8d1}
-.quest-level.active{border:1px solid #ffd477;background:linear-gradient(145deg,#74512cae,#3d3450d9 70%,#243451);box-shadow:0 0 0 2px #ffd47724,0 0 26px #ffd47735,0 7px 0 #291e24,0 14px 24px #02091665,inset 0 1px #fff4cf55;animation:levelFloat 3s ease-in-out infinite}
-.quest-level.active .level-status{color:#ffe29a}
-.quest-level.active .level-number{color:#ffe6b2}
-.quest-level.active .level-icon{background:linear-gradient(145deg,#fff0b7,#e5a84c);border-color:#fff0bd;box-shadow:0 0 20px #ffd47755;animation:currentPulse 2s ease-in-out infinite}
-.quest-level.active .level-bottom{color:#ffe2a0}
-.level-pulse{font-size:9px;color:#9cf1d0;text-shadow:0 0 9px #8be5c2;animation:twinkle 1.1s infinite alternate}
-.quest-level.locked{border:1px dashed #9cb0c566;background:linear-gradient(145deg,#172d47cc,#0e2038dd);filter:saturate(.65)}
-.quest-level.locked .level-status{color:#aabbd0}
-.quest-level.locked .level-icon{background:linear-gradient(145deg,#62758b,#344b64);color:#d7e3ef;border-color:#91a7bd66}
-.quest-level.locked .level-main b{color:#d6e2ed}
-.quest-level.locked .level-main small{color:#9fb2c7}
-.quest-level.locked .level-bottom{color:#a8bbcf}
-.level-lock{font-size:15px;color:#c5d3e0}
-.quest-board-caption{grid-column:1/-1;text-align:center;padding:4px 0 0;color:#b9cce0;font-size:7px;font-weight:1000;letter-spacing:1.6px}
-.tree-footnote{text-align:center;color:#c3d3e2;font-size:9px;margin:13px 0 1px}
-@keyframes levelFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-@media(max-width:680px){.quest-intro{margin-bottom:14px}.quest-intro p{font-size:10px}.quest-board{gap:9px;padding:15px 10px 13px;border-radius:17px}.quest-level{min-height:133px;padding:9px 8px 8px;border-radius:12px}.level-main{gap:7px;padding:8px 0}.level-icon{flex-basis:36px;width:36px;height:36px;border-radius:11px;font-size:21px}.level-main b{font-size:8px;letter-spacing:.2px}.level-main small{font-size:7px}.level-number,.level-status{font-size:6px;letter-spacing:.45px}.level-bottom{font-size:5.5px;letter-spacing:.45px}.quest-hud{padding:10px 12px}.quest-hud-foot{font-size:6px}}
-@media(max-width:360px){.quest-board{gap:7px;padding:12px 8px}.quest-level{min-height:140px;padding:8px 7px}.level-icon{flex-basis:31px;width:31px;height:31px;font-size:18px}.level-main b{font-size:7px}.level-main small{font-size:6.5px}}
+/* A full Christmas tree, wrapped in a spiral of lights and family milestones. */
+.tree-intro{text-align:center;max-width:620px;margin:-4px auto 16px}
+.tree-eyebrow{display:inline-block;padding:6px 12px;border:1px solid #ffd47755;border-radius:30px;background:#ffd47712;color:#ffe3a0;font-size:8px;font-weight:1000;letter-spacing:2px}
+.tree-intro h3{font:clamp(25px,4vw,37px)/1.05 Righteous,cursive;margin:11px 0 6px;color:#fff8e9}
+.tree-intro h3 em{font-style:normal;color:#ffd477}
+.tree-intro p{margin:0;color:#bfd0e1;font-size:11px;line-height:1.5}
+.tree-progress{max-width:570px;margin:0 auto 14px;padding:11px 15px;border:1px solid #ffffff25;border-radius:13px;background:linear-gradient(110deg,#0a1930ed,#173657ed);box-shadow:inset 0 1px #ffffff12,0 8px 22px #02091655}
+.tree-progress-head,.tree-progress-foot{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tree-progress-head{font-size:8px;font-weight:1000;letter-spacing:1.2px;color:#dce9f6}.tree-progress-head b{color:#ffe19a;font-size:8px}
+.tree-progress-lights{display:flex;gap:7px;margin:9px 0 7px}
+.tree-progress-lights i{height:7px;flex:1;border-radius:8px;background:#ffffff20;box-shadow:inset 0 1px 2px #0005}
+.tree-progress-lights i.lit{background:linear-gradient(90deg,#58c99c,#a8f0c9);box-shadow:0 0 10px #8be5c277}
+.tree-progress-lights i.current{background:linear-gradient(90deg,#f2bd61,#ffe8a8);box-shadow:0 0 13px #ffd477aa;animation:bulbPulse 1.5s infinite alternate}
+.tree-progress-foot{font-size:7px;font-weight:1000;letter-spacing:.8px;color:#a9bfd3}.tree-progress-foot span:first-child{color:#8be5c2}
+.christmas-tree-scene{position:relative;isolation:isolate;max-width:760px;height:590px;margin:0 auto 4px;overflow:hidden;border:1px solid #a9d9ed38;border-radius:22px;background:radial-gradient(ellipse at 50% 43%,#315d7280,transparent 54%),linear-gradient(155deg,#183d60 0%,#102b49 55%,#0b203a 100%);box-shadow:inset 0 1px #ffffff22,0 18px 35px #02091670}
+.christmas-tree-scene:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.55;background-image:radial-gradient(2px 2px at 12% 16%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 85% 19%,#ffe6a1 50%,transparent 60%),radial-gradient(1px 1px at 46% 57%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 91% 78%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 8% 84%,#fff 50%,transparent 60%)}
+.tree-glow{position:absolute;left:50%;top:47px;width:340px;height:430px;transform:translateX(-50%);border-radius:50%;background:#62d6a31c;filter:blur(38px);z-index:-1}
+.family-tree-art{position:absolute;width:390px;height:550px;left:50%;top:25px;transform:translateX(-50%);overflow:visible;filter:drop-shadow(0 12px 18px #020d1b88)}
+.tree-topper{position:absolute;z-index:3;top:17px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:#ffe8a5;text-shadow:0 0 14px #ffe18c}
+.tree-topper span{font-size:42px;line-height:1;animation:topperGlow 2.4s ease-in-out infinite}
+.tree-topper small{white-space:nowrap;font-size:6px;font-weight:1000;letter-spacing:1.3px;margin-top:3px}
+.tree-baubles circle{filter:drop-shadow(0 0 7px #ffe5a366)}
+.tree-bulbs circle{filter:drop-shadow(0 0 7px currentColor);animation:bulbPulse 1.6s ease-in-out infinite alternate}
+.tree-milestone{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;width:225px;min-height:65px;padding:7px 9px;border:1px solid #ffffff2b;border-radius:13px;background:linear-gradient(135deg,#0b203beF,#183b58ed);box-shadow:0 7px 18px #02091677,inset 0 1px #ffffff1a;backdrop-filter:blur(7px)}
+.tree-milestone>div{min-width:0;display:flex;flex-direction:column;gap:2px}
+.tree-milestone b{font-size:8px;line-height:1.15;letter-spacing:.5px;color:#fff8e9}
+.tree-milestone small{font-size:7px;line-height:1.2;color:#c2d2e2}
+.tree-milestone em{font-style:normal;font-size:6px;font-weight:1000;letter-spacing:.9px;color:#8be5c2}
+.tree-milestone .ornament{position:relative;flex:0 0 42px;width:42px;height:46px;display:grid;place-items:center;border-radius:48% 48% 50% 50%;font-size:21px;background:radial-gradient(circle at 35% 25%,#fff9d9,#f0c76c 42%,#a65b36 100%);border:2px solid #fff0b4;box-shadow:inset -4px -5px 9px #7d3b3255,inset 3px 3px 7px #fff8d8,0 0 14px #ffd47755}
+.tree-milestone .ornament:before{content:"";position:absolute;top:-8px;left:50%;width:9px;height:7px;transform:translateX(-50%);border:2px solid #d8b66c;border-bottom:0;border-radius:6px 6px 0 0}
+.tree-milestone .ornament i{position:absolute;right:-5px;bottom:-4px;width:17px;height:17px;display:grid;place-items:center;border-radius:50%;background:#102744;border:1px solid #ffe5a5;color:#ffe5a5;font:900 7px Nunito;font-style:normal}
+.tree-milestone.done{border-color:#79dcb65c}
+.tree-milestone.done .ornament{background:radial-gradient(circle at 35% 25%,#e2ffec,#68d5a4 46%,#17634f)}
+.tree-milestone.done em{color:#9bf1d1}
+.tree-milestone.current{border:1px solid #ffe09a;background:linear-gradient(135deg,#684a2beF,#263d58f5);box-shadow:0 0 0 2px #ffd47724,0 0 23px #ffd47755,0 8px 20px #02091688;animation:milestoneFloat 2.8s ease-in-out infinite}
+.tree-milestone.current .ornament{background:radial-gradient(circle at 35% 25%,#fffde2,#ffe08b 48%,#bd6a36);box-shadow:0 0 20px #ffd477aa,inset 3px 3px 7px #fff8d8}
+.tree-milestone.current em{color:#ffe29a}
+.tree-milestone.waiting{border-style:dashed;border-color:#9eb4ca88;background:#10243bdc}
+.tree-milestone.waiting .ornament{background:radial-gradient(circle at 35% 25%,#d6e4f0,#829ab2 50%,#344d67);border-color:#c6d7e8}
+.tree-milestone.waiting em{color:#d5c28f}
+.milestone-one{left:13px;top:100px}.milestone-two{right:13px;top:169px}.milestone-three{left:13px;top:259px}.milestone-four{right:13px;top:337px}.milestone-five{left:13px;top:420px}.milestone-six{right:13px;top:486px}
+.tree-base-label{position:absolute;bottom:13px;left:0;right:0;text-align:center;color:#c4d6e5;font-size:7px;font-weight:1000;letter-spacing:2px}
+.tree-tinsel{position:absolute;top:45%;color:#ffe6a1;font-size:12px;letter-spacing:5px;opacity:.7;text-shadow:0 0 12px #ffd477}
+.tinsel-left{left:12px;transform:rotate(-70deg)}.tinsel-right{right:12px;transform:rotate(70deg)}
+.tree-footnote{text-align:center;color:#c3d3e2;font-size:9px;margin:12px 0 1px}
+@keyframes topperGlow{0%,100%{transform:scale(.94);filter:drop-shadow(0 0 5px #ffe18c)}50%{transform:scale(1.12);filter:drop-shadow(0 0 16px #ffe18c)}}
+@keyframes bulbPulse{from{opacity:.62;filter:drop-shadow(0 0 3px currentColor)}to{opacity:1;filter:drop-shadow(0 0 10px currentColor)}}
+@keyframes milestoneFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media(max-width:680px){
+ .tree-intro p{font-size:10px}.christmas-tree-scene{height:650px;border-radius:17px}
+ .family-tree-art{width:310px;height:470px;top:87px;opacity:.95}
+ .tree-glow{top:115px;width:280px;height:390px}
+ .tree-topper{top:14px}.tree-topper span{font-size:35px}.tree-topper small{font-size:5px}
+ .tree-milestone{width:calc(50% - 10px);min-height:70px;padding:6px 5px;gap:5px;border-radius:10px}
+ .tree-milestone .ornament{flex-basis:32px;width:32px;height:36px;font-size:16px;border-width:1.5px}
+ .tree-milestone .ornament i{width:14px;height:14px;font-size:6px}
+ .tree-milestone b{font-size:7px;letter-spacing:0}.tree-milestone small{font-size:6px}.tree-milestone em{font-size:5px;letter-spacing:.4px}
+ .milestone-one{left:6px;top:105px}.milestone-two{right:6px;top:190px}
+ .milestone-three{left:6px;top:275px}.milestone-four{right:6px;top:360px}
+ .milestone-five{left:6px;top:445px}.milestone-six{right:6px;top:530px}
+ .tree-tinsel{font-size:9px;letter-spacing:2px}.tinsel-left{left:4px}.tinsel-right{right:4px}
+ .tree-progress{padding:10px 11px}.tree-progress-head{font-size:7px}.tree-progress-head b{font-size:7px}.tree-progress-foot{font-size:6px}
+}
+@media(max-width:380px){
+ .christmas-tree-scene{height:680px}
+ .family-tree-art{width:280px;height:440px;top:110px}
+ .tree-milestone{width:calc(50% - 8px);min-height:73px}
+ .milestone-one{top:110px}.milestone-two{top:200px}.milestone-three{top:290px}.milestone-four{top:380px}.milestone-five{top:470px}.milestone-six{top:560px}
+ .tree-milestone .ornament{flex-basis:28px;width:28px;height:32px;font-size:14px}
+ .tree-milestone b{font-size:6.5px}.tree-milestone small{font-size:5.7px}
+}
